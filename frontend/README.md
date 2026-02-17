@@ -1,73 +1,83 @@
-# React + TypeScript + Vite
+# TOMS — Inventory Intelligence Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A mock React application for a New England variety store's inventory intelligence system. Three-tier dashboard (Daily Pulse, Inventory Health, Buying Intelligence) with an AI copilot chat panel on every screen.
 
-Currently, two official plugins are available:
+## Prerequisites
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### macOS
 
-## React Compiler
+1. **Install Homebrew** (if not already installed):
+   ```bash
+   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+   ```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+2. **Install Node.js** (v18 or later):
+   ```bash
+   brew install node
+   ```
 
-## Expanding the ESLint configuration
+3. **Verify installation:**
+   ```bash
+   node --version   # should print v18.x or later
+   npm --version    # should print 9.x or later
+   ```
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Install Dependencies
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+From the `frontend/` directory:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+cd frontend
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Run (Development)
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run dev
 ```
+
+Opens at **http://localhost:5173/**. Hot-reloads on file changes.
+
+## Build (Production)
+
+```bash
+npm run build
+```
+
+Output goes to `frontend/dist/`. To preview the production build locally:
+
+```bash
+npm run preview
+```
+
+## Project Structure
+
+```
+frontend/src/
+  styles/         CSS files (theme tokens, layout, cards, chat, charts)
+  context/        React context (dark/light theme)
+  layouts/        Main 3-column layout (sidebar | dashboard | chat)
+  components/
+    common/       Reusable components (KPICard, StatusBadge, Sidebar, ThemeToggle)
+    chat/         AI copilot chat panel
+    dashboard/
+      tier1/      Daily Pulse — KPI cards, revenue charts
+      tier2/      Inventory Health — stockout alerts, dead stock, seasonal readiness
+      tier3/      Buying Intelligence — SKU productivity, ABC/XYZ, closeout tracker
+  data/           Mock data (hardcoded from 2025 sales analysis)
+  types/          TypeScript interfaces
+```
+
+## Tech Stack
+
+- **Vite** — build tool
+- **React 19** + **TypeScript**
+- **Tailwind CSS v4** — utility styling + CSS custom properties for theming
+- **Recharts** — bar charts, sparklines, scatter plots
+- **React Router** — tier navigation
+- **Lucide React** — icons
+
+## Theme
+
+Dark/light mode toggle in the sidebar (sun/moon icon). Defaults to dark. Colors are Apple-inspired with no purple. Theme persists to localStorage.
