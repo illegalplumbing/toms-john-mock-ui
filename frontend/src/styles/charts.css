@@ -1,0 +1,138 @@
+/* ============================================
+   Chart Container Styles
+   ============================================ */
+
+.chart-container {
+  width: 100%;
+  height: 100%;
+  cursor: default;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.chart-container .recharts-cartesian-grid-horizontal line,
+.chart-container .recharts-cartesian-grid-vertical line {
+  stroke: var(--color-chart-grid);
+}
+
+.chart-container .recharts-text {
+  fill: var(--color-chart-text);
+  font-size: 11px;
+}
+
+.chart-container .recharts-tooltip-wrapper {
+  outline: none;
+  pointer-events: none;
+}
+
+/* Kill all Recharts interactive/selection visuals */
+.chart-container .recharts-tooltip-cursor {
+  display: none !important;
+}
+
+.chart-container .recharts-active-dot {
+  display: none;
+}
+
+.chart-container .recharts-bar-rectangle,
+.chart-container .recharts-scatter-symbol,
+.chart-container .recharts-area {
+  cursor: default;
+}
+
+.chart-container .recharts-surface {
+  cursor: default;
+}
+
+/* Sparklines — fully non-interactive */
+.sparkline-wrapper .recharts-surface {
+  cursor: default;
+  pointer-events: none;
+}
+
+/* Custom tooltip */
+.chart-tooltip {
+  background-color: var(--color-bg-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  padding: 10px 14px;
+  box-shadow: var(--shadow-md);
+  font-size: 12px;
+}
+
+.chart-tooltip-label {
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: 4px;
+}
+
+.chart-tooltip-value {
+  color: var(--color-text-secondary);
+}
+
+/* Weekly revenue chart */
+.weekly-chart-wrapper {
+  width: 100%;
+  height: 280px;
+}
+
+/* Day-of-week mini chart */
+.dow-chart-wrapper {
+  width: 100%;
+  height: 180px;
+}
+
+/* Sparkline in KPI cards */
+.sparkline-wrapper {
+  width: 100%;
+  min-width: 0;
+  height: 40px;
+  margin-top: 8px;
+}
+
+/* SKU productivity histogram */
+.histogram-wrapper {
+  width: 100%;
+  height: 300px;
+}
+
+/* ABC/XYZ scatter */
+.scatter-wrapper {
+  width: 100%;
+  height: 350px;
+}
+
+/* Inventory aging stacked bar */
+.aging-chart-wrapper {
+  width: 100%;
+  height: 300px;
+}
+
+/* Gauge for seasonal index */
+.gauge-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.gauge-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+.gauge-bar {
+  width: 100%;
+  height: 6px;
+  background-color: var(--color-border-subtle);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+.gauge-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.6s ease;
+}

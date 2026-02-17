@@ -1,0 +1,129 @@
+/* ============================================
+   TOMS Color System — Apple-inspired tokens
+   ============================================ */
+
+:root {
+  /* Backgrounds */
+  --color-bg-primary: #ffffff;
+  --color-bg-secondary: #f5f5f7;
+  --color-bg-surface: #fbfbfd;
+  --color-bg-elevated: #ffffff;
+
+  /* Text */
+  --color-text-primary: #1d1d1f;
+  --color-text-secondary: #6e6e73;
+  --color-text-tertiary: #86868b;
+  --color-text-inverse: #ffffff;
+
+  /* Borders */
+  --color-border: #d2d2d7;
+  --color-border-subtle: #e8e8ed;
+
+  /* Accents */
+  --color-accent-blue: #0071e3;
+  --color-accent-blue-hover: #0077ed;
+  --color-accent-green: #34c759;
+  --color-accent-red: #ff3b30;
+  --color-accent-orange: #ff9f0a;
+  --color-accent-teal: #5ac8fa;
+
+  /* Semantic */
+  --color-success: #34c759;
+  --color-warning: #ff9f0a;
+  --color-danger: #ff3b30;
+  --color-info: #5ac8fa;
+
+  /* Chart palette */
+  --color-chart-1: #0071e3;
+  --color-chart-2: #34c759;
+  --color-chart-3: #ff9f0a;
+  --color-chart-4: #ff3b30;
+  --color-chart-5: #5ac8fa;
+  --color-chart-6: #30b0c7;
+  --color-chart-bar: #0071e3;
+  --color-chart-bar-highlight: #2997ff;
+  --color-chart-grid: #e8e8ed;
+  --color-chart-text: #6e6e73;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.12);
+
+  /* Sidebar */
+  --color-sidebar-bg: #fafafa;
+  --color-sidebar-active: #f0f0f5;
+  --color-sidebar-text: #6e6e73;
+  --color-sidebar-text-active: #1d1d1f;
+
+  /* Chat */
+  --color-chat-bg: #fafafa;
+  --color-chat-msg-ai: #f0f0f5;
+  --color-chat-msg-user: #0071e3;
+  --color-chat-msg-user-text: #ffffff;
+  --color-chat-input-bg: #ffffff;
+  --color-chat-input-border: #d2d2d7;
+}
+
+.dark {
+  /* Backgrounds */
+  --color-bg-primary: #000000;
+  --color-bg-secondary: #1d1d1f;
+  --color-bg-surface: #2c2c2e;
+  --color-bg-elevated: #1c1c1e;
+
+  /* Text */
+  --color-text-primary: #f5f5f7;
+  --color-text-secondary: #86868b;
+  --color-text-tertiary: #6e6e73;
+  --color-text-inverse: #1d1d1f;
+
+  /* Borders */
+  --color-border: #38383a;
+  --color-border-subtle: #2c2c2e;
+
+  /* Accents (brighter for dark bg) */
+  --color-accent-blue: #2997ff;
+  --color-accent-blue-hover: #40a9ff;
+  --color-accent-green: #30d158;
+  --color-accent-red: #ff453a;
+  --color-accent-orange: #ff9f0a;
+  --color-accent-teal: #64d2ff;
+
+  /* Semantic */
+  --color-success: #30d158;
+  --color-warning: #ff9f0a;
+  --color-danger: #ff453a;
+  --color-info: #64d2ff;
+
+  /* Chart palette */
+  --color-chart-1: #2997ff;
+  --color-chart-2: #30d158;
+  --color-chart-3: #ff9f0a;
+  --color-chart-4: #ff453a;
+  --color-chart-5: #64d2ff;
+  --color-chart-6: #5ac8fa;
+  --color-chart-bar: #2997ff;
+  --color-chart-bar-highlight: #64d2ff;
+  --color-chart-grid: #38383a;
+  --color-chart-text: #86868b;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.4);
+
+  /* Sidebar */
+  --color-sidebar-bg: #0d0d0d;
+  --color-sidebar-active: #1c1c1e;
+  --color-sidebar-text: #86868b;
+  --color-sidebar-text-active: #f5f5f7;
+
+  /* Chat */
+  --color-chat-bg: #0d0d0d;
+  --color-chat-msg-ai: #1c1c1e;
+  --color-chat-msg-user: #2997ff;
+  --color-chat-msg-user-text: #ffffff;
+  --color-chat-input-bg: #1c1c1e;
+  --color-chat-input-border: #38383a;
+}
